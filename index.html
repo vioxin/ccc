@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>WebRTC Remote Desktop POC</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background: #222; color: #fff; }
+        video { width: 80%; max-width: 1000px; border: 2px solid #555; background: #000; cursor: crosshair; }
+        .controls { margin: 20px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>WebRTC リモートデスクトップ</h1>
+    <div class="controls">
+        <button id="hostBtn">ホストになる (画面を共有)</button>
+        <button id="viewerBtn">ビューワーになる (画面を操作)</button>
+    </div>
+    <video id="remoteVideo" autoplay playsinline></video>
+    <div id="status">接続待機中...</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
